@@ -2,9 +2,13 @@
 
 #include <string.h>
 
-char *strcpy(char *destination, const char *source)
-{
+char *strcpy(char *destination, const char *source) {
 	/* TODO: Implement strcpy(). */
+	int i = 0; 
+	while (source[i] != '\0') {
+		destination[i] = source[i];
+		i++;
+	}
 	return destination;
 }
 
