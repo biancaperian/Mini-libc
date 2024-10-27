@@ -8,5 +8,5 @@
 int close(int fd)
 {
 	/* TODO: Implement close(). */
-	return -1;
+	return syscall(3, fd);
 }
