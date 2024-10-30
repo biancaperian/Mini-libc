@@ -17,6 +17,5 @@ int truncate(const char *path, off_t length)
 		errno = -rezultat;
 		return -1;
 	}
-	
-	return syscall(76, path, length);  
+	return syscall(76, path, length);
 }

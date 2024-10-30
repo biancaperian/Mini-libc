@@ -9,10 +9,8 @@ unsigned int sleep(unsigned int seconds) {
     t1.tv_nsec = 0;
     t2.tv_nsec = 0;
     int rezultat = nanosleep(&t1, &t2);
-    if ( rezultat < 0) {
+    if (rezultat < 0) {
         return t2.tv_sec;
     }
-
     return 0;
-
 }
